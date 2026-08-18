@@ -1,0 +1,49 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Configure Chrome Profile Labeler</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body {
+      font-family: system-ui, sans-serif;
+      margin: 0;
+      min-width: 480px;
+    }
+    main {
+      padding: 28px;
+      max-width: 720px;
+      margin: 0 auto;
+    }
+    .card {
+      border: 1px solid #8885;
+      border-radius: 12px;
+      padding: 18px;
+    }
+    h1 { margin-top: 0; }
+    .row { margin: 10px 0; }
+    .k { opacity: .65; font-size: 12px; }
+    .v { font-weight: 700; word-break: break-word; margin-top: 3px; }
+    #status { margin-top: 18px; font-weight: 700; }
+  </style>
+</head>
+<body>
+<main>
+  <div class="card">
+    <h1>Chrome Profile Labeler</h1>
+    <div class="row">
+      <div class="k">Profile label</div>
+      <div id="label" class="v">—</div>
+    </div>
+    <div class="row">
+      <div class="k">Badge</div>
+      <div id="badge" class="v">—</div>
+    </div>
+    <div id="status">Configuring…</div>
+  </div>
+</main>
+<script src="profile_config.js"></script>
+<script src="setup.js"></script>
+</body>
+</html>

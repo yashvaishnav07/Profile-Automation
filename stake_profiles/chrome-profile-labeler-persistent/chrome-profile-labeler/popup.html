@@ -1,0 +1,55 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Chrome Profile Labeler</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main>
+    <h1>Chrome Profile Label</h1>
+
+    <label>
+      Full profile name
+      <input
+        id="fullLabel"
+        type="text"
+        maxlength="80"
+        placeholder="31_name@example.com"
+      >
+    </label>
+
+    <label>
+      Toolbar badge
+      <input
+        id="badgeLabel"
+        type="text"
+        maxlength="4"
+        placeholder="31"
+      >
+      <span class="hint">
+        1–4 characters, for example 31, A1, P3
+      </span>
+    </label>
+
+    <label class="check">
+      <input id="prefixTitles" type="checkbox">
+      <span>Prefix website tab titles with the badge</span>
+    </label>
+
+    <button id="save">Save for this Chrome profile</button>
+
+    <div id="status" aria-live="polite"></div>
+
+    <p class="note">
+      Pin this extension in Chrome if you want the badge to stay
+      visible beside the address bar. Hover over the icon to see
+      the full profile name.
+    </p>
+  </main>
+
+  <script src="profile_config.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
